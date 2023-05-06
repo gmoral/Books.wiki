@@ -39,7 +39,9 @@ Here, the hotel has kindly provided a hair dryer for your convenience, but appar
 What happens when the hair dryer stops working? The hotel has to call in a skilled professional. To fix the hardwired hair dryer, the power to the room will have to be cut, rendering it temporarily useless. Then, the technician must use special tool to disconnect the hair dryer and replace it with a new one.
 This is how you would approach working with tightly coupled code. In this scenario, the hair dryer is tightly coupled to the wall, and you can 't easily modify one without impacting the other.
 
-![hairdryer](https://user-images.githubusercontent.com/805764/236630196-78255197-d0f1-4299-b0e9-c7d83223dee8.png)
+<img src="https://user-images.githubusercontent.com/805764/236630196-78255197-d0f1-4299-b0e9-c7d83223dee8.png" 
+     width="200" 
+     height="200" />
 
 # Comparing electrical wiring to Design Patterns
  
