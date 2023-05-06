@@ -41,7 +41,8 @@ This is how you would approach working with tightly coupled code. In this scenar
 
 <img src="https://user-images.githubusercontent.com/805764/236630196-78255197-d0f1-4299-b0e9-c7d83223dee8.png" 
      width="200" 
-     height="200" />
+     height="200" 
+/>
 
 # Comparing electrical wiring to Design Patterns
  
@@ -51,5 +52,9 @@ In an analogy to software design, the sockets is an interface, and the plug with
 
 In contrast to the hardwired hair dryer, plugs and sockets define a loosely coupled model for connecting electrical appliances.
 
+<img src="https://user-images.githubusercontent.com/805764/236634138-f2053b54-69cb-4166-854f-f7a61b17f2ed.png" 
+     width="200" 
+     height="200"
+/>
 
 
