@@ -43,7 +43,7 @@ This is how you would approach working with tightly coupled code. In this scenar
      width="200" 
      height="200" 
 />
-
+[1.3]
 # Comparing electrical wiring to Design Patterns
  
 Usually, we don't wire electrical appliances together by attaching the cable directly to the wall. Instead, as in 1.4, we use plugs and sockets. A socket defines a shape that the plug must match.
@@ -56,5 +56,5 @@ In contrast to the hardwired hair dryer, plugs and sockets define a loosely coup
      width="200" 
      height="200"
 />
-
+[1.4]
 
