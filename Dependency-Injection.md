@@ -18,4 +18,13 @@ To learn about DI, you must first understand its purpose.
 
 # Writing maintainable code
 
+The purpose of most programing techniques is to deliver working software as efficiently as possible. One aspect of that is to write maintainable code.
+
+An excellent way to make code more maintainable is through loose coupling.
+
+Program to an interface, not on implementation.
+
+Loose coupling makes code extensible, and extensibility makes it maintainable.
+
+# Understanding the purpose of DI
 
