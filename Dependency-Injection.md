@@ -41,8 +41,13 @@ This is how you would approach working with tightly coupled code. In this scenar
 
 ![hairdryer](https://user-images.githubusercontent.com/805764/236630196-78255197-d0f1-4299-b0e9-c7d83223dee8.png)
 
+# Comparing electrical wiring to Design Patterns
+ 
+Usually, we don't wire electrical appliances together by attaching the cable directly to the wall. Instead, as in 1.4, we use plugs and sockets. A socket defines a shape that the plug must match.
 
+In an analogy to software design, the sockets is an interface, and the plug with its appliance is an implementation. This means that the room( the application) has one or more (hopefully) more sockets, and the users of the room (the developers) can plug in appliances as they please, potentially even a customer-supplied hair dryer.
 
+In contrast to the hardwired hair dryer, plugs and sockets define a loosely coupled model for connecting electrical appliances.
 
 
 
