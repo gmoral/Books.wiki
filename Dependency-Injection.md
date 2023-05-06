@@ -8,7 +8,7 @@ _When you go and get things out of the refrigerator for yourself, you can cause 
 
 _What you should be doing is stating a need, "I need something to drink with lunch," and then we will make you have something when sit down to eat._
 
-I DI terminology, we often talk about service and components.
+In DI terminology, we often talk about service and components.
 
 Service is typically an Abstraction.
 
