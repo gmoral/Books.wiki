@@ -28,3 +28,13 @@ Loose coupling makes code extensible, and extensibility makes it maintainable.
 
 # Understanding the purpose of DI
 
+DI enables loose coupling, and loose coupling makes code more maintainable. 
+Software developments is still a rather new profession, so in many ways we're still figuring out how to implement good architecture.
+
+# Checking into a cheap hotel ( Explain software design to non-technical people)
+
+If you're staying at a cheap hotel, you might encounter a sight like the one in figure 1.3.
+Here, the hotel has kindly provided a hair dryer for your convenience, but apparently they don't trust you to leave the hair dryer for the next guess: the appliance is directly attached to the wall outlet. The hotel management decided that the cost of replacing stolen hair dryers is high enough to justify what's otherwise an obviously inferior implementation.
+
+
+
