@@ -137,3 +137,11 @@ Classification, Abstraction, Generalization are key "tools" for the Analyst
 
 # Analysis Models to Design Models
 
+# Understanding user stories
+
+What are the elements you can identity here?
+
+# Template of user story
+
+![ScannQR-Page-24 drawio](https://github.com/gmoral/Books/assets/805764/3ad5b370-1078-46e6-b0f8-c4a8e6367bbb)
+
