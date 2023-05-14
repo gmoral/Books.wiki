@@ -91,5 +91,33 @@ https://www.artyfactory.com/art_appreciation/animals_in_art/pablo_picasso.htm
 
 Find the right abstraction for the problem you are looking at during a given point in time of the design process
 
+# What we design versus how?
+
+What
+  - Declarative
+  - Problem domain
+  - Requirement
+  - Interface
+
+How 
+  - Constructive
+  - Solution domain
+  - Implementation
+  - Algorithm
+
+# Example: Moving myself
+
+What: I want to move from A to B
+
+How : 
+  Boat
+  Bicycle
+  Truck
+  Car
+  Train
+  Bus
+  Helicopter
+  Skateboard
+  Airplane
 
 
