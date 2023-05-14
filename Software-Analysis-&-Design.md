@@ -124,3 +124,8 @@ How :
 
 ![ScannQR-Page-21 drawio](https://github.com/gmoral/Books/assets/805764/9d34f9f4-9375-491b-be39-b74500721f0a)
 
+# Layering as abstraction
+
+![ScannQR-Page-22 drawio](https://github.com/gmoral/Books/assets/805764/13c2e854-ca7f-4d9a-b9c9-5db707c786d5)
+
+
