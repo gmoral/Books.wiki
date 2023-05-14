@@ -27,7 +27,7 @@ _Essentially all models are wrong. but some of them are useful_
 
   - So, what can we learn from them?
 
-**Purposes of Models**
+# Purposes of Models
 
   - Understanding: Manage complexity
   - Communication:
@@ -43,7 +43,7 @@ _Essentially all models are wrong. but some of them are useful_
     - Verify the design meet the requirements
     - Verify the system follows the design
 
-**Design (verb, noun)**
+# Design (verb, noun)
 
 Definition
   Design(v) = the process of making decisions about something that is to be built or create:
@@ -51,6 +51,14 @@ Definition
   Design(n) = the plans, drawings, etc, that show how something can be made
 
 Pitfall: "design" & "model" can be verb and a noun
+
+# How do "modeling" and "design" related?
+
+Modeling and designing often go hand-in-hand:
+
+A model is used to understand, reason, analyse, break-down, which leads to adaptation and refinement of the design
+
+![ScannQR-Page-18 drawio (2)](https://github.com/gmoral/Books/assets/805764/cf74e408-a5a4-4d7e-91e7-ca1b8e8dbedf)
 
 
 
