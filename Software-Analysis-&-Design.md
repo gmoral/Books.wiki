@@ -60,6 +60,9 @@ A model is used to understand, reason, analyse, break-down, which leads to adapt
 
 ![ScannQR-Page-18 drawio (3)](https://github.com/gmoral/Books/assets/805764/566be5af-10ed-4673-ad74-6f8bc139e343)
 
+Diagram types
+
+![ScannQR-Page-18 drawio (4)](https://github.com/gmoral/Books/assets/805764/67ccffc9-780f-4c7c-ae4a-05744da30542)
 
 
 
