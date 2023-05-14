@@ -68,5 +68,12 @@ A model is used to understand, reason, analyse, break-down, which leads to adapt
 
 ![ScannQR-Page-19 drawio](https://github.com/gmoral/Books/assets/805764/da854b27-3318-440f-8984-263586c55869)
 
+# Abstraction
 
+Abstraction: extract the essence of a concept
+  - Exclusion of detail
+  - Generalization
+  - Classification/grouping
+
+Use abstractions to avoid(artificial) dependencies on the implementation (hw/sw) details
 
