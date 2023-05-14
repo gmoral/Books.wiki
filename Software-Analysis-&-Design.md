@@ -145,3 +145,22 @@ What are the elements you can identity here?
 
 ![ScannQR-Page-24 drawio](https://github.com/gmoral/Books/assets/805764/3ad5b370-1078-46e6-b0f8-c4a8e6367bbb)
 
+# 6 Benefits of a Good User Stories
+
+Building blocks of product
+  - Each User Story incrementally adds customer values to the product
+
+Brings User closer
+  - Makes product development resolve around customer value by focusing on user needs
+
+Highest value Delivery
+  - Helps deliver customer focused features that yield highest value
+
+Foster Collaboration
+  - Encourage collaboration among the user. Product owner and the development team.
+
+Shared Understanding
+  - Helps develop shared understanding of user needs through conversations
+
+Boots Transparency
+  - Boots transparency between team members which strengthens trust
