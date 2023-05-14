@@ -87,4 +87,9 @@ https://www.artyfactory.com/art_appreciation/animals_in_art/pablo_picasso.htm
 
 ![ScannQR-Page-20 drawio (1)](https://github.com/gmoral/Books/assets/805764/fb9dcb36-90ad-4225-abd1-e4cc6803bb10)
 
+# Abstraction
+
+Find the right abstraction for the problem you are looking at during a given point in time of the design process
+
+
 
