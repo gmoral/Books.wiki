@@ -135,3 +135,5 @@ Clear your mind must be, to see the pattern in the complexity
 
 Classification, Abstraction, Generalization are key "tools" for the Analyst
 
+# Analysis Models to Design Models
+
