@@ -85,6 +85,6 @@ https://www.artyfactory.com/art_appreciation/animals_in_art/pablo_picasso.htm
 
 # Example: Computation
 
-![ScannQR-Page-20 drawio](https://github.com/gmoral/Books/assets/805764/ec901fe2-150d-43f0-9f49-f0d0c8d04c58)
+![ScannQR-Page-20 drawio (1)](https://github.com/gmoral/Books/assets/805764/fb9dcb36-90ad-4225-abd1-e4cc6803bb10)
 
 
