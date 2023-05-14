@@ -164,3 +164,22 @@ Shared Understanding
 
 Boots Transparency
   - Boots transparency between team members which strengthens trust
+
+# How to write an agile user story
+
+1. Define your end user (Who will be using your product?)
+2. Specify what they want (What solution are you offering?)
+3. Describe the benefit (What will you gain from using your product?)
+4. Add acceptance criteria (What determines this story as done?
+
+Top tips to create a good user story
+
+Develop a person profile to visualise your end user
+Always write from your end user's perspective
+Avoid adding technical details too early
+Try not to add too many acceptance criteria
+Keep stories brief, breaking them up if you need to
+Make sure they meet your "definition of done"
+
+
+
