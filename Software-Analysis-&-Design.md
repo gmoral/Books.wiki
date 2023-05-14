@@ -120,4 +120,7 @@ How :
   Skateboard
   Airplane
 
+# Design Thinking
+
+![ScannQR-Page-21 drawio](https://github.com/gmoral/Books/assets/805764/9d34f9f4-9375-491b-be39-b74500721f0a)
 
