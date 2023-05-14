@@ -77,3 +77,8 @@ Abstraction: extract the essence of a concept
 
 Use abstractions to avoid(artificial) dependencies on the implementation (hw/sw) details
 
+# Abstraction acc to Picasso
+
+![ProgressiveAbstraction](https://github.com/gmoral/Books/assets/805764/d24e37f1-d82b-4d17-abd7-8b9a44963bd0)
+
+
