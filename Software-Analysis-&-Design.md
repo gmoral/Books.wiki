@@ -129,3 +129,9 @@ How :
 ![ScannQR-Page-22 drawio](https://github.com/gmoral/Books/assets/805764/13c2e854-ca7f-4d9a-b9c9-5db707c786d5)
 
 
+# Key tools
+
+Clear your mind must be, to see the pattern in the complexity
+
+Classification, Abstraction, Generalization are key "tools" for the Analyst
+
