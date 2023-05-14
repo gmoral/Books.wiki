@@ -181,5 +181,16 @@ Try not to add too many acceptance criteria
 Keep stories brief, breaking them up if you need to
 Make sure they meet your "definition of done"
 
+How do I organize user stories?
 
+USER STORIES
+
+THEME
+   EPIC
+     USER STORIES
+       TASK
+       TASK
+   EPIC
+     USER STORIES
+     USER STORIES
 
