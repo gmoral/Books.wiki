@@ -79,6 +79,8 @@ Use abstractions to avoid(artificial) dependencies on the implementation (hw/sw)
 
 # Abstraction acc to Picasso
 
-![ProgressiveAbstraction](https://github.com/gmoral/Books/assets/805764/d24e37f1-d82b-4d17-abd7-8b9a44963bd0)
+![picasso_bulls](https://github.com/gmoral/Books/assets/805764/5bd8f3a0-9982-4a8e-9f79-f4a9353797e9)
+
+https://www.artyfactory.com/art_appreciation/animals_in_art/pablo_picasso.htm
 
 
