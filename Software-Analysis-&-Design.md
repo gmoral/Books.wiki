@@ -18,3 +18,39 @@ Models focus o the essential
 **Modeling**(verb): the process of creating a model; choosing what to represent and how.
 
 ![ScannQR-Page-18 drawio (1)](https://github.com/gmoral/Books/assets/805764/7d0e140e-8323-4045-bafd-79271d0f7c8d)
+
+**Models are abstract and simplified**
+
+_Essentially all models are wrong. but some of them are useful_
+
+  - Useful for a specific purpose, but only that.
+
+  - So, what can we learn from them?
+
+**Purposes of Models**
+
+  - Understanding: Manage complexity
+  - Communication:
+    - Create shared understanding & representation
+    - Discuss with team
+    - Explain to stakeholders
+
+  - Implementation:
+    - Guide the construction
+    - Generate implementation
+
+  - Analysis:
+    - Verify the design meet the requirements
+    - Verify the system follows the design
+
+**Design (verb, noun)**
+
+Definition
+  Design(v) = the process of making decisions about something that is to be built or create:
+
+  Design(n) = the plans, drawings, etc, that show how something can be made
+
+Pitfall: "design" & "model" can be verb and a noun
+
+
+
