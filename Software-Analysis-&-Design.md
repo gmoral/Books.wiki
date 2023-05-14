@@ -58,7 +58,8 @@ Modeling and designing often go hand-in-hand:
 
 A model is used to understand, reason, analyse, break-down, which leads to adaptation and refinement of the design
 
-![ScannQR-Page-18 drawio (2)](https://github.com/gmoral/Books/assets/805764/cf74e408-a5a4-4d7e-91e7-ca1b8e8dbedf)
+![ScannQR-Page-18 drawio (3)](https://github.com/gmoral/Books/assets/805764/566be5af-10ed-4673-ad74-6f8bc139e343)
+
 
 
 
