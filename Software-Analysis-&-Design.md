@@ -83,4 +83,8 @@ Use abstractions to avoid(artificial) dependencies on the implementation (hw/sw)
 
 https://www.artyfactory.com/art_appreciation/animals_in_art/pablo_picasso.htm
 
+# Example: Computation
+
+![ScannQR-Page-20 drawio](https://github.com/gmoral/Books/assets/805764/ec901fe2-150d-43f0-9f49-f0d0c8d04c58)
+
 
