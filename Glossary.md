@@ -1,7 +1,9 @@
 DI or Dependency Injection
 
 DTO = Data transfer object
+
 DAO = Data access object
+
 BO = Business object
 
 Un objeto de transferencia de datos (en [inglés](https://es.wikipedia.org/wiki/Idioma_ingl%C3%A9s): data transfer object, abreviado DTO)[1](https://es.wikipedia.org/wiki/Objeto_de_transferencia_de_datos#cite_note-msdn-1)​[2](https://es.wikipedia.org/wiki/Objeto_de_transferencia_de_datos#cite_note-fowler-2)​ es un objeto que transporta datos entre procesos. La motivación de su uso tiene relación con el hecho que la comunicación entre procesos se realiza generalmente mediante interfaces remotas (por ejemplo, [servicios web](https://es.wikipedia.org/wiki/Servicio_web)), donde cada llamada es una operación costosa.[2](https://es.wikipedia.org/wiki/Objeto_de_transferencia_de_datos#cite_note-fowler-2)​ Como la mayor parte del costo de cada llamada está relacionado con la comunicación de ida y vuelta entre el cliente y servidor, una forma de reducir el número de llamadas es usando un objeto (el DTO) que agrega los datos que habrían sido transferidos por cada llamada, pero que son entregados en una sola llamada.[2](https://es.wikipedia.org/wiki/Objeto_de_transferencia_de_datos#cite_note-fowler-2)​
