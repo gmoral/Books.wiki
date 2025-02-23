@@ -14,6 +14,8 @@ Jacobson reconized that architetures like this have three fundamental kinds of o
 
 <img width="199" alt="EBI" src="https://github.com/user-attachments/assets/ac7617cd-3262-4260-bc16-c56aa9c32091" />
 
+Entity objects are repositories of application independent business rules. The methods on indie objects perform functions that are valid in any of the applications that the entity object can be used in.
+
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
 
 Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development" (2004) - Craig Larman
