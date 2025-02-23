@@ -1,5 +1,8 @@
 # Use Case 
 
+<img width="220" alt="EBI" src="https://github.com/user-attachments/assets/30d45900-38e8-4e1d-a890-fdd198191f47" />
+
+
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
 
 Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development" (2004) - Craig Larman
