@@ -40,6 +40,9 @@ Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
 # DTO Model Entity
 
+<img width="221" alt="Entities" src="https://github.com/user-attachments/assets/581f6cfd-8457-40f3-835b-0f2755ceeee1" />
+
+
 Patterns of Enterprise Application Architecture" (2002) - Martin Fowler
 
 Domain-Driven Design: Tackling Complexity in the Heart of Software" (2003) - Eric Evans
