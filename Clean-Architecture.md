@@ -1,4 +1,4 @@
-# Use Case 
+# Use Case (Interaction Descriptions)
 
 <img width="220" alt="EBI" src="https://github.com/user-attachments/assets/30d45900-38e8-4e1d-a890-fdd198191f47" />
 
