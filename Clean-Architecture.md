@@ -59,7 +59,6 @@ enum AuthError: Error {
 }
 
 // MARK: - Domain Layer
-// Entidad de negocio
 struct UserEntity {
     let username: String
     let password: String
