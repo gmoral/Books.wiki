@@ -49,3 +49,188 @@ Implementing Domain-Driven Design" (2013) - Vaughn Vernon
 Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
 
+# DEMO
+```swift
+
+enum AuthError: Error {
+        case invalidCredentials
+        case userNotFound
+        case serviceError
+}
+
+// MARK: - Domain Layer
+// Entidad de negocio
+struct UserEntity {
+    let username: String
+    let password: String
+    let firstName: String
+    let lastName: String
+}
+
+// Protocolo del repositorio
+protocol AuthRepository {
+    func login(username: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void)
+    func authenticate(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void)
+    func logout()
+
+    
+protocol AuthenticateUserUseCase {
+    func login(username: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void)
+    func register(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void)
+    func logout()
+}
+
+class AuthenticateUserUseCaseImpl: AuthenticateUserUseCase {
+    
+    private let repository: AuthRepository
+    
+    init(repository: AuthRepository) {
+        self.repository = repository
+    }
+    
+    func login(username: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void) {
+        guard !username.isEmpty, !password.isEmpty else {
+            completion(.failure(AuthError.invalidCredentials))
+            return
+        }
+        repository.login(username: username, password: password, completion: completion)
+    }
+    
+    func register(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void) {
+        guard !username.isEmpty, !password.isEmpty, !firstName.isEmpty, !lastName.isEmpty else {
+            completion(.failure(AuthError.invalidCredentials))
+            return
+        }
+        repository.authenticate(username: username, firstName: firstName, lastName: lastName, password: password, completion: completion)
+    }
+    
+    func logout() {
+        repository.logout()
+    }
+}
+  
+// MARK: - Data Layer
+
+// Modelo de datos de red
+struct UserDTO {
+    let username: String
+    let password: String
+    let firstName: String
+    let lastName: String
+}
+
+// Modelo de datos de base de datos
+struct UserModel {
+    let username: String
+    let password: String
+    let firstName: String
+    let lastName: String
+}
+
+// Protocolo del servicio de autenticación
+protocol AuthService {
+    func authenticate(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserDTO, Error>) -> Void)
+}
+
+// Implementación del servicio de autenticación
+class AuthServiceImpl: AuthService {
+    func authenticate(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserDTO, Error>) -> Void) {
+        DispatchQueue.global().asyncAfter(deadline: .now() + 1) {
+            completion(.success(UserDTO(username: username, password: password, firstName: firstName, lastName: lastName)))
+        }
+
+        DispatchQueue.global().asyncAfter(deadline: .now() + 1) {
+            completion(.success(UserDTO(username: username, firstName: firstName, lastName: lastName)))
+        }
+    }
+}
+
+// Mapper para convertir entre modelos
+class UserMapper {
+    static func map(from dto: UserDTO) -> UserEntity {
+        return UserEntity(username: dto.username, password: dto.password, firstName: dto.firstName, lastName: dto.lastName)
+    }
+    
+    static func map(from model: UserModel) -> UserEntity {
+        return UserEntity(username: model.username, password: model.password, firstName: model.firstName, lastName: model.lastName)
+    }
+    
+    static func mapToModel(from entity: UserEntity) -> UserModel {
+        return UserModel(username: entity.username, password: entity.password, firstName: entity.firstName, lastName: entity.lastName)
+    }
+}
+
+// Protocolo de base de datos
+protocol UserDao {
+    func fetchUser(username: String, password: String) -> UserModel?
+    func saveUser(userModel: UserModel)
+    func clearUserData()
+}
+
+// Implementación de base de datos en memoria
+class InMemoryUser: UserDao {
+    private var storage: [String: UserModel] = [:]
+    
+    func fetchUser(username: String, password: String) -> UserModel? {
+        if let model = storage[username], model.password == password {
+            return model
+        }
+        return nil
+
+        return storage[username]
+    }
+    
+    func saveUser(userModel: UserModel) {
+        storage[userModel.username] = userModel
+    }
+    
+    func clearUserData() {
+        storage.removeAll()
+    }
+}
+
+// Implementación del repositorio
+class AuthRepositoryImpl: AuthRepository {
+    private let authService: AuthService
+    private let userDao: UserDao
+    
+    init(authService: AuthService, userDao: UserDao) {
+        self.authService = authService
+        self.userDao = userDao
+    }
+    
+    func login(username: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void) {
+        if let cachedUser = userDao.fetchUser(username: username, password: password) {
+            completion(.success(UserMapper.map(from: cachedUser)))
+        } else {
+            completion(.failure(NSError(domain: "User not found", code: 404, userInfo: nil)))
+        }
+    }
+    private let authService: AuthService
+    private let userDao: UserDao
+    
+    init(authService: AuthService, databaseManager: UserDao) {
+        self.authService = authService
+        self.userDao = userDao
+    }
+    
+        }
+    
+    func authenticate(username: String, firstName: String, lastName: String, password: String, completion: @escaping (Result<UserEntity, Error>) -> Void) {
+        authService.authenticate(username: username, firstName: firstName, lastName: lastName, password: password) { result in
+            switch result {
+            case .success(let userDTO):
+                let userEntity = UserMapper.map(from: userDTO)
+                self.userDao.saveUser(userModel: UserMapper.mapToModel(from: userEntity))
+                completion(.success(userEntity))
+            case .failure(let error):
+                completion(.failure(error))
+            }
+        }
+    }
+    
+    func logout() {
+        userDao.clearUserData()
+    }
+}
+```
