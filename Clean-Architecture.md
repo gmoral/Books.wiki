@@ -1,6 +1,11 @@
 # Use Case
 A use case is nothing more and nothing less than a formal description of how a user interacts with a system in orders to achieve a specific goal.
 
+If we're going to have a delivery independent architecture, we need to start with relivery independent use cases. 
+
+# Partitioning
+
+
 <img width="220" alt="EBI" src="https://github.com/user-attachments/assets/30d45900-38e8-4e1d-a890-fdd198191f47" />
 
 
