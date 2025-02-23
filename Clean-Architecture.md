@@ -1,3 +1,8 @@
+# Clean Architecture
+
+<img width="523" alt="CA" src="https://github.com/user-attachments/assets/9e068c87-2720-4900-89fa-6136dc59a961" />
+
+
 # Use Case
 A use case is nothing more and nothing less than a formal description of how a user interacts with a system in orders to achieve a specific goal.
 
