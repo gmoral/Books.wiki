@@ -10,7 +10,7 @@ If we're going to have a delivery independent architecture, we need to start wit
 
 # Partitioning
 
-Jacobson reconized that architetures like this have three fundamental kinds of objects. _**Business objects**_, which he called entities. User interface objects, which he called _**boundaries**_, and use case objects, which he called _**controls**_, but that we will call **_interactors_**. to avoid confusion with model view controller.
+Jacobson reconized that architetures like this have three fundamental kinds of objects. _**Business objects**_, which he called entities. User interface objects, which he called _**boundaries**_, and use case objects, which he called _**controls**_, but that we will call **_interactors_**, to avoid confusion with model view controller.
 
 <img width="199" alt="EBI" src="https://github.com/user-attachments/assets/ac7617cd-3262-4260-bc16-c56aa9c32091" />
 
