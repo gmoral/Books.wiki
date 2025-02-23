@@ -18,7 +18,7 @@ Jacobson reconized that architetures like this have three fundamental kinds of o
 
 **Use cases** are application specific. Use cases are also implemented by interactor objects. Therefore, interactor objects. And that means that any application specific business rule belongs inside of an interactor object.
 
-The interactors achive their goals with application specific logic taht calls the application agnostic logic whithin the entities.
+The interactors achive their goals with application specific logic that calls the application agnostic logic whithin the entities.
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
 
