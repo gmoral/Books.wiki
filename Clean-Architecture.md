@@ -14,7 +14,9 @@ Jacobson reconized that architetures like this have three fundamental kinds of o
 
 <img width="199" alt="EBI" src="https://github.com/user-attachments/assets/ac7617cd-3262-4260-bc16-c56aa9c32091" />
 
-Entity objects are repositories of application independent business rules. The methods on indie objects perform functions that are valid in any of the applications that the entity object can be used in.
+**Entity objects** are repositories of application independent business rules. The methods on indie objects perform functions that are valid in any of the applications that the entity object can be used in.
+
+**Use cases** are application specific. Use cases are also implemented by interactor objects. Therefore, interactor objects. And that means that any application specific business rule belongs inside of an interactor object.
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
 
