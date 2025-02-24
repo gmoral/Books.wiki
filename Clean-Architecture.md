@@ -27,7 +27,7 @@ One of the jobs of the use case is to accept input data from the user and delive
 
 <img width="518" alt="SA" src="https://github.com/user-attachments/assets/1c990fed-701c-4b60-9020-aae06fbba480" />
 
-Boundary objects isolate the use cases from a delivery mechanism and provide a communications pathway between the two. If you.ve got an MVC system or a console system or a thick client system, all of that delivery stuff is on the far side of the boundary. The use cases on the other side know nothing about it. 
+Boundary objects isolate the use cases from a delivery mechanism and provide a communications pathway between the two. If you've got an MVC system or a console system or a thick client system, all of that delivery stuff is on the far side of the boundary. The use cases on the other side know nothing about it. 
 
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
