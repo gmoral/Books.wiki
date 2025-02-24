@@ -20,7 +20,8 @@ Jacobson reconized that architetures like this have three fundamental kinds of o
 
 The interactors achive their goals with application specific logic that calls the application agnostic logic whithin the entities.
 
-<img width="998" alt="Iterator" src="https://github.com/user-attachments/assets/1687a2eb-75fb-43ed-b890-4735e47397b4" />
+<img width="738" alt="AE" src="https://github.com/user-attachments/assets/7b755bac-8913-46ee-9143-176e1ac1d9af" />
+
 
 One of the jobs of the use case is to accept input data from the user and deliver output data back to the user. This is the job of the third kind of object, the boundary object.
 
