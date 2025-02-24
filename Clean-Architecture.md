@@ -38,6 +38,9 @@ Writing Effective Use Cases" (2000) - Alistair Cockburn
 
 Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
+# Isolation
+
+
 # Repository
 
 Patterns of Enterprise Application Architecture" (2002) - Martin Fowler
@@ -82,7 +85,7 @@ Implementing Domain-Driven Design" (2013) - Vaughn Vernon
 Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
 
-# DEMO
+# Case Study
 ```swift
 
 enum AuthError: Error {
