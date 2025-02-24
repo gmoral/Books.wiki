@@ -51,7 +51,7 @@ Implementing Domain-Driven Design" (2013) - Vaughn Vernon
 
 Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
-# Patron Mappers
+# Pattern Mappers
 
 Patterns of Enterprise Application Architecture" (2002) - Martin Fowler
 
@@ -61,7 +61,7 @@ Implementing Domain-Driven Design" (2013) - Vaughn Vernon
 
 Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
-# Servicios
+# Services
 
 Enterprise Integration Patterns" (2003) - Gregor Hohpe & Bobby Woolf
 
