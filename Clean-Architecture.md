@@ -22,6 +22,9 @@ The interactors achive their goals with application specific logic that calls th
 
 <img width="998" alt="Iterator" src="https://github.com/user-attachments/assets/1687a2eb-75fb-43ed-b890-4735e47397b4" />
 
+One of the jobs of the use case is to accept input data from the user and deliver output data back to the user. This is the job of the third kind of object, the boundary object.
+
+<img width="518" alt="SA" src="https://github.com/user-attachments/assets/1c990fed-701c-4b60-9020-aae06fbba480" />
 
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
