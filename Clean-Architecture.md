@@ -20,6 +20,10 @@ Jacobson reconized that architetures like this have three fundamental kinds of o
 
 The interactors achive their goals with application specific logic that calls the application agnostic logic whithin the entities.
 
+<img width="998" alt="Iterator" src="https://github.com/user-attachments/assets/1687a2eb-75fb-43ed-b890-4735e47397b4" />
+
+
+
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
 
 Applying UML and Patterns: An Introduction to Object-Oriented Analysis and Design and Iterative Development" (2004) - Craig Larman
