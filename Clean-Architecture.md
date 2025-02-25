@@ -31,6 +31,7 @@ Boundary objects isolate the use cases from a delivery mechanism and provide a c
 
 The deliver mechanism gathers user data, wraps it up a neat nice canonical form, ships it to the through to the boundary to the interactors. The interactor then invoke their aplication specific business rules. They go on to manipulate the entity object, and they're aplication agnostic business rule. Finally, they gather the result data together, wrap it up into a nice, canonical form and ship it back through  the boundary to delivery mechanism.
    
+<img width="670" alt="Delivery" src="https://github.com/user-attachments/assets/6187fbde-e97b-4d7b-967c-b689ac5df2a4" />
 
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
