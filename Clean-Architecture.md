@@ -35,7 +35,7 @@ The deliver mechanism gathers user data, wraps it up a neat nice canonical form,
    
 <img width="851" alt="SA" src="https://github.com/user-attachments/assets/be874b5a-4b6b-42bf-bf3d-42ce76624184" />
 
-And so the business rules, both the aplication specific and the application agnostic ones, are strongly decoupled from the delivery mechanism. In the case of delivered system, the whole web framework hangs off the side of the application architecture, the way your appendix hang off the side of your large intestine.
+And so the business rules, both the application specific and the application agnostic ones, are strongly decoupled from the delivery mechanism. In the case of delivered system, the whole web framework hangs off the side of the application architecture, the way your appendix hang off the side of your large intestine. And that the way it should be. Whether the application is delivered over the web or an a console, or through a thick client, or even as a set of web services, the delivery mechanism should hang off the side of the primary architecture like an appendix.
 
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
