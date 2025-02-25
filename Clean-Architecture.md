@@ -35,6 +35,7 @@ The deliver mechanism gathers user data, wraps it up a neat nice canonical form,
    
 <img width="851" alt="SA" src="https://github.com/user-attachments/assets/be874b5a-4b6b-42bf-bf3d-42ce76624184" />
 
+And so the business rules, both the aplication specific and the application agnostic ones, are strongly decoupled from the delivery mechanism. In the case of delivered system, the whole web framework hangs off the side of the application architecture, the way your appendix hang off the side of your large intestine.
 
 
 Object-Oriented Software Engineering: A Use Case Driven Approach" (1992) - Ivar Jacobson
