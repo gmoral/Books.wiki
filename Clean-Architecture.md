@@ -12,7 +12,7 @@ If we're going to have a delivery independent architecture, we need to start wit
 
 Jacobson reconized that architetures like this have three fundamental kinds of objects. Business objects, which he called **entities**. User interface objects, which he called _**boundaries**_, and use case objects, which he called _**controls**_, but that we will call **_interactors_**, to avoid confusion with model view controller.
 
-<img width="199" alt="EBI" src="https://github.com/user-attachments/assets/ac7617cd-3262-4260-bc16-c56aa9c32091" />
+<img width="624" alt="SA" src="https://github.com/user-attachments/assets/5a85544d-9728-4141-9e25-3861b7442ef5" />
 
 **Entity objects** are repositories of application independent business rules. The methods on indie objects perform functions that are valid in any of the applications that the entity object can be used in.
 
