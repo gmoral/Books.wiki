@@ -3,6 +3,8 @@
 <img width="523" alt="CA" src="https://github.com/user-attachments/assets/9e068c87-2720-4900-89fa-6136dc59a961" />
 
 
+So let's tie all this together. What you are looking here, is a diagram of "The Clean Architecture" Here you can see that I've divided the architecture into four layers. Entities, Use cases, controllers and devices. Four layers is convenient for the purpose of this diagram in this discussion, but 
+
 # Use Case
 A use case is nothing more and nothing less than a formal description of how a user interacts with a system in orders to achieve a specific goal.
 
