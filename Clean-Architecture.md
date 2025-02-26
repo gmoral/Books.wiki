@@ -64,7 +64,8 @@ Now, you've heard me preach on and on about dependency management, and if you'll
 
 First we want independence from change. Now, suppose we've got two modules modules, modules N, which does not change very frequently, but module F, which does change very frequently. Which of these two modules should be independent? Things that don't change very often should be independent of things that do change very often. So N should be independent of F. F should depend on N, if any dependency should exist at all. Now, what about cost? Modules with a high cost of change should be independent. Modules with low cost of change, should depend on modules that have high cost to change. Okay, now what about risk? Let's say we've got modules R. Module R is critical. Any litle bugs in here can really cost a lot of money. The risk is high. But module S is ancillary. Bugs in S, changes in S, don't supply any risk, don't cause any risk. Which of these two modules should be independent? Risky modules should be independent of safe modules.
  
-<img width="633" alt="Risk" src="https://github.com/user-attachments/assets/5850147e-5d20-4c7f-8c64-11d9a0d8cf5c" />
+<img width="606" alt="Risk" src="https://github.com/user-attachments/assets/7c673c1c-e5df-46c2-81b5-04a17c15d61f" />
+
 
 # Repository
 
