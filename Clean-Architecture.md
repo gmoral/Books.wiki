@@ -66,6 +66,8 @@ First we want independence from change. Now, suppose we've got two modules modul
  
 <img width="606" alt="Risk" src="https://github.com/user-attachments/assets/7c673c1c-e5df-46c2-81b5-04a17c15d61f" />
 
+<img width="406" alt="CS" src="https://github.com/user-attachments/assets/31493abe-7a48-42d7-b691-4e6134be1d3d" />
+
 
 # Repository
 
