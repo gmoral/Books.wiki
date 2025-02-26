@@ -70,7 +70,15 @@ The decople the client from the service allows for independent developability, t
 
 <img width="406" alt="CS" src="https://github.com/user-attachments/assets/31493abe-7a48-42d7-b691-4e6134be1d3d" />
 
+The client and the service that are being decoupled, must not depend upon the decoupling mode. Consider de proxy pattern, or better yet, just consider the fact that what we're really trying to do is get one function to call another, regadless of whether we're in a statically linked monolith or all the way out to a service-oriented architecture or microservices. All we're trying to do is get one function to call another, regardless of how many marshaling layers the are in between.  
+
 <img width="572" alt="Decouple Mode" src="https://github.com/user-attachments/assets/cf9b0e80-5616-4a36-b982-011de4beaada" />
+
+All right, so let's say we're got a couple of modules here, the client and the service module, and within the client module there's a function A, and function a wants to call function B inside de service module. Now clearly, if this is a statically linked monolith, or even a dynamically linked nonolith using JAR files or something like that, then this call could be made directly. A could just call B. Or we could pu t an interface in between them, have some interface that B implements, and then A could call B through the interface. That would probably be a little bit better. But now let's say that we want to put a microservice in between them, or maybe some threads in between them, or just simple processes in between them, we're going to hace to marshal that function call somehow an dwe can use the proxy pattern for that. So, we get a proxy that implements the B interface, A calls the B interface, but proxy catches it. And then the proxy marshals the function call across the boundary, wheter it's a microservice boundary using REST, or a thread boundary using a funny little mailbox cues or something like that. They talk to something on the far side, wich we often call a listener, wicht reassembles and unmarchals the call, and then finally makes the call to B. And so, A still calls B without knowing about all this marshaling that's going on. 
+
+All those marshaling techniques, the message cues, or the sockets, or whatever, I mean, all of those can be abstracted away from the original function call and implemented in some kind of low level derivative or implementation, allowing the original function call to remain independent of all that low level marshaling implementation.
+
+<img width="595" alt="Proxy" src="https://github.com/user-attachments/assets/3aca80d2-1f41-4327-85f7-073ec78a865d" />
 
 
 # Repository
