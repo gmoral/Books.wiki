@@ -56,6 +56,14 @@ How does the database fit into all of this? Are your entity objects persistent? 
 
 <img width="524" alt="DB" src="https://github.com/user-attachments/assets/c6a6ce6f-ab6f-4df8-be1f-7d326f61ffc4" />
 
+# Independence
+
+Now, you've heard me preach on and on about dependency management, and if you'll recall, the SOLID principles are dependency management principles.But did it ever occur to you that management of dependencies is the creation of independence? Now, I want you to think about that. What is it that we want to be independent, and what should it be independent of?
+
+<img width="484" alt="IFC" src="https://github.com/user-attachments/assets/e11b40d3-7de0-4e7d-acd3-a41dfed8ffc8" />
+
+
+
 # Repository
 
 Patterns of Enterprise Application Architecture" (2002) - Martin Fowler
