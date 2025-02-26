@@ -70,6 +70,8 @@ The decople the client from the service allows for independent developability, t
 
 <img width="406" alt="CS" src="https://github.com/user-attachments/assets/31493abe-7a48-42d7-b691-4e6134be1d3d" />
 
+<img width="572" alt="Decouple Mode" src="https://github.com/user-attachments/assets/cf9b0e80-5616-4a36-b982-011de4beaada" />
+
 
 # Repository
 
