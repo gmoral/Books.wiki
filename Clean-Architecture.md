@@ -50,6 +50,10 @@ Clean Architecture" (2017) - Robert C. Martin (Uncle Bob)
 
 # Database
 
+How does the database fit into all of this? Are your entity objects persistent? Do they get stored in a database? If you are using Rails, do your entity objects derive from active record? If you are using Hibernate, is Hibernate fetching your entity objects from the database? Probaby not. Database contain data structures and not business objects?
+
+<img width="524" alt="DB" src="https://github.com/user-attachments/assets/c6a6ce6f-ab6f-4df8-be1f-7d326f61ffc4" />
+
 # Repository
 
 Patterns of Enterprise Application Architecture" (2002) - Martin Fowler
